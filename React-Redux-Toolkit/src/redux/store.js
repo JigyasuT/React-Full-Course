@@ -11,4 +11,4 @@ export const store = configureStore({
 // create store
 // wrap app component under Provider
 // create Slice
-// register reducer in store
+// register reducer in store  
